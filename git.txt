@@ -1,0 +1,12 @@
+Some commands - 
+
+git reset (hashcode) - used to move your current branch pointer (HEAD) to a specific state.
+
+git restore (hashcode) - used to undo uncommitted changes in your working directory or staging area.
+
+git stash - allows you to temporarily save your uncommitted changes (both staged and unstaged) to a local stack, reverting your working directory to match the last commit.
+  
+git stash pop - reapplies the latest changes and deletes them from the stash list.
+
+git restore --staged <file_path> - unstage a staged file.
+ 
